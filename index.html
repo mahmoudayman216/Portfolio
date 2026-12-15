@@ -1,0 +1,1039 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mahmoud Abdelbade | Aspiring AI Engineer &amp; Computer Science Student</title>
+  <meta name="description" content="Official developer portfolio of Mahmoud Abdelbade, a second-year Computer Science student at Mansoura University, Egypt, specializing in Artificial Intelligence, Python programming, and mathematics." />
+  <meta name="keywords" content="Mahmoud Abdelbade, Aspiring AI Engineer, Computer Science Student, Mansoura University, Artificial Intelligence, Python Developer, Portfolio" />
+  <meta name="author" content="Mahmoud Abdelbade" />
+  <meta name="theme-color" content="#060913" />
+
+  <!-- Open Graph / Social Sharing Metadata -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Mahmoud Abdelbade | Aspiring AI Engineer &amp; Computer Science Student" />
+  <meta property="og:description" content="Second-year Computer Science student specializing in Artificial Intelligence at Mansoura University, Egypt. Exploring mathematics, Python, and emerging technologies." />
+  <meta property="og:locale" content="en_US" />
+
+  <!-- Twitter Card Metadata -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Mahmoud Abdelbade | Aspiring AI Engineer" />
+  <meta name="twitter:description" content="Computer Science student specializing in Artificial Intelligence at Mansoura University, Egypt." />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="./assets/images/favicon.svg" />
+
+  <!-- Google Fonts: Inter & Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Apply saved theme before first paint to prevent flash -->
+  <script>
+    (function () {
+      try {
+        var savedTheme = localStorage.getItem('portfolio-theme');
+        if (savedTheme === 'light' || savedTheme === 'dark') {
+          document.documentElement.setAttribute('data-theme', savedTheme);
+        }
+      } catch (e) {
+        /* Fallback to default dark theme */
+      }
+    })();
+  </script>
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <!-- Accessible Skip Link -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Ambient Background Layers -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-glow ambient-glow--primary"></div>
+    <div class="ambient-glow ambient-glow--secondary"></div>
+    <div class="ambient-grid"></div>
+  </div>
+
+  <!-- Header & Primary Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Mahmoud Abdelbade Home">
+        <span class="brand-mark" aria-hidden="true">M</span>
+        <span class="brand-text">Mahmoud<span class="brand-dot">.</span></span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#education" class="nav-link">Journey</a></li>
+          <li><a href="#focus" class="nav-link">Focus</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          id="theme-toggle"
+          class="icon-btn theme-toggle"
+          aria-label="Switch to light mode"
+          aria-pressed="false"
+          title="Toggle color theme"
+        >
+          <!-- Sun icon (shown in dark mode to switch to light) -->
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <!-- Moon icon (shown in light mode to switch to dark) -->
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          id="menu-toggle"
+          class="icon-btn menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+        >
+          <span class="hamburger" aria-hidden="true">
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+          </span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation" hidden>
+      <ul class="mobile-nav-list">
+        <li><a href="#home" class="mobile-nav-link">Home</a></li>
+        <li><a href="#about" class="mobile-nav-link">About</a></li>
+        <li><a href="#skills" class="mobile-nav-link">Skills</a></li>
+        <li><a href="#projects" class="mobile-nav-link">Projects</a></li>
+        <li><a href="#education" class="mobile-nav-link">Education &amp; Journey</a></li>
+        <li><a href="#focus" class="mobile-nav-link">What I Do</a></li>
+        <li><a href="#objective" class="mobile-nav-link">Career Objective</a></li>
+        <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="home" class="hero section" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="hero-badge">
+            <span class="status-pulse" aria-hidden="true"></span>
+            <span>Mansoura University &middot; Computer Science (AI)</span>
+          </div>
+
+          <h1 id="hero-title" class="hero-title">
+            Mahmoud <span class="gradient-text">Abdelbade</span>
+          </h1>
+
+          <p class="hero-subtitle">Aspiring AI Engineer | Computer Science Student</p>
+
+          <div class="hero-typing-row" aria-live="polite">
+            <span class="typing-prompt" aria-hidden="true">&gt;</span>
+            <span id="typed-role" class="typed-role">Aspiring AI Engineer</span>
+            <span class="typing-cursor" aria-hidden="true"></span>
+          </div>
+
+          <div class="hero-description">
+            <p>
+              Hi, I'm Mahmoud Abdelbade, a Computer Science student specializing in Artificial Intelligence. I enjoy exploring the intersection of mathematics, programming, and emerging technologies to build meaningful solutions that can make a positive impact on people's lives.
+            </p>
+            <p>
+              I'm continuously developing my technical skills, exploring new ideas, and working toward becoming a professional AI Engineer.
+            </p>
+          </div>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore My Projects</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <span>Let's Connect</span>
+            </a>
+          </div>
+
+          <ul class="hero-highlights" aria-label="Quick profile highlights">
+            <li class="highlight-item">
+              <span class="highlight-label">Academic Year</span>
+              <span class="highlight-value">Second Year</span>
+            </li>
+            <li class="highlight-item">
+              <span class="highlight-label">Specialization</span>
+              <span class="highlight-value">Artificial Intelligence</span>
+            </li>
+            <li class="highlight-item">
+              <span class="highlight-label">Python Level</span>
+              <span class="highlight-value">Intermediate</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Hero Visual: AI & Modern Developer Workspace -->
+        <div class="hero-visual reveal" data-delay="120">
+          <div class="workspace-frame">
+            <img
+              src="./assets/images/ai-neural-mesh.svg"
+              alt="Abstract neural network visualization symbolizing artificial intelligence and mathematical computing"
+              class="workspace-mesh"
+            />
+
+            <div class="code-card" aria-label="Developer workspace code preview">
+              <div class="code-card-header">
+                <div class="window-dots" aria-hidden="true">
+                  <span></span><span></span><span></span>
+                </div>
+                <span class="code-filename">ai_foundation.py</span>
+                <span class="code-lang-pill">Python</span>
+              </div>
+
+              <pre class="code-block"><code><span class="tok-kw">class</span> <span class="tok-cls">AIEngineerPath</span>:
+    <span class="tok-kw">def</span> <span class="tok-fn">__init__</span>(<span class="tok-self">self</span>):
+        <span class="tok-self">self</span>.student = <span class="tok-str">"Mahmoud Abdelbade"</span>
+        <span class="tok-self">self</span>.university = <span class="tok-str">"Mansoura University"</span>
+        <span class="tok-self">self</span>.python_level = <span class="tok-str">"Intermediate"</span>
+        <span class="tok-self">self</span>.math_core = [
+            <span class="tok-str">"Linear Algebra"</span>,
+            <span class="tok-str">"Calculus"</span>,
+            <span class="tok-str">"Statistics"</span>,
+        ]
+
+    <span class="tok-kw">def</span> <span class="tok-fn">focus</span>(<span class="tok-self">self</span>):
+        <span class="tok-kw">return</span> <span class="tok-str">"Building foundations for AI"</span></code></pre>
+
+              <div class="code-card-footer">
+                <div class="metric-chip">
+                  <span class="metric-dot metric-dot--blue" aria-hidden="true"></span>
+                  <span>OOP &amp; Data Structures</span>
+                </div>
+                <div class="metric-chip">
+                  <span class="metric-dot metric-dot--violet" aria-hidden="true"></span>
+                  <span>Math for AI</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT ME SECTION ==================== -->
+    <section id="about" class="about section" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">About Me</span>
+          <h2 id="about-heading" class="section-title">Bridging Mathematics, Code &amp; Curiosity</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-media reveal">
+            <div class="profile-frame">
+              <img
+                src="./assets/images/profile.jpg"
+                alt="Mahmoud Abdelbade"
+                class="profile-image"
+                width="400"
+                height="400"
+              />
+            </div>
+
+            <div class="profile-meta-card">
+              <div class="meta-row">
+                <span class="meta-key">University</span>
+                <span class="meta-val">Mansoura University, Egypt</span>
+              </div>
+              <div class="meta-row">
+                <span class="meta-key">Academic Standing</span>
+                <span class="meta-val">Second Year CS Student</span>
+              </div>
+              <div class="meta-row">
+                <span class="meta-key">Specialization</span>
+                <span class="meta-val">Artificial Intelligence</span>
+              </div>
+              <div class="meta-row">
+                <span class="meta-key">Primary Language</span>
+                <span class="meta-val">Python (Intermediate)</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-content card reveal" data-delay="100">
+            <p>
+              I am a second-year Computer Science student at Mansoura University in Egypt, specializing in Artificial Intelligence.
+            </p>
+            <p>
+              I have a strong interest in mathematics, programming, and emerging technologies. My learning journey is driven by curiosity, continuous improvement, and the desire to transform theoretical knowledge into practical solutions.
+            </p>
+            <p>
+              I have completed learning the fundamentals of Python and developed an intermediate level of proficiency. I have also studied Object-Oriented Programming, file handling, and working with Python libraries.
+            </p>
+            <p>
+              Alongside programming, I am developing my mathematical foundation through Linear Algebra, Calculus, and Statistics, which are essential areas for understanding Artificial Intelligence and Machine Learning.
+            </p>
+            <p>
+              I enjoy exploring new technologies, challenging myself with programming problems, and continuously expanding my knowledge.
+            </p>
+            <p class="about-ambition">
+              My long-term ambition is to become an AI Engineer, gain experience at a leading international technology company, and eventually establish my own global technology company.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TECHNICAL SKILLS SECTION ==================== -->
+    <section id="skills" class="skills section" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Technical Skills</span>
+          <h2 id="skills-heading" class="section-title">Foundations, Tools &amp; Learning Domains</h2>
+          <p class="section-subtitle">
+            An honest snapshot of my current programming proficiency, mathematical coursework, tools, and areas of ongoing exploration.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Card 1: Programming Languages -->
+          <article class="skill-card card reveal">
+            <div class="skill-card-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <div>
+                <h3 class="skill-card-title">Programming Languages</h3>
+                <span class="skill-card-caption">Core Language</span>
+              </div>
+            </div>
+
+            <div class="skill-meter-group">
+              <div class="skill-meter-header">
+                <span class="skill-name">Python</span>
+                <span class="level-badge level-badge--intermediate">Intermediate</span>
+              </div>
+              <div class="skill-bar" role="progressbar" aria-label="Python proficiency: Intermediate" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100">
+                <div class="skill-bar-fill" style="width: 60%;"></div>
+              </div>
+              <p class="skill-note">
+                Completed fundamentals and actively building intermediate problem-solving and OOP fluency.
+              </p>
+            </div>
+          </article>
+
+          <!-- Card 2: Python Concepts -->
+          <article class="skill-card card reveal" data-delay="60">
+            <div class="skill-card-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="7" height="7" rx="1.5"></rect>
+                  <rect x="14" y="3" width="7" height="7" rx="1.5"></rect>
+                  <rect x="14" y="14" width="7" height="7" rx="1.5"></rect>
+                  <rect x="3" y="14" width="7" height="7" rx="1.5"></rect>
+                </svg>
+              </div>
+              <div>
+                <h3 class="skill-card-title">Python Concepts</h3>
+                <span class="skill-card-caption">Studied &amp; Practiced</span>
+              </div>
+            </div>
+
+            <ul class="skill-tags">
+              <li class="skill-tag">Object-Oriented Programming (OOP)</li>
+              <li class="skill-tag">File Handling</li>
+              <li class="skill-tag">Python Libraries</li>
+              <li class="skill-tag">Functions</li>
+              <li class="skill-tag">Loops and Conditions</li>
+              <li class="skill-tag">Data Structures</li>
+            </ul>
+          </article>
+
+          <!-- Card 3: Mathematics -->
+          <article class="skill-card card reveal" data-delay="120">
+            <div class="skill-card-head">
+              <div class="skill-icon skill-icon--violet" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 19h16"></path>
+                  <path d="M4 15l4-6 4 3 4-7 4 4"></path>
+                </svg>
+              </div>
+              <div>
+                <h3 class="skill-card-title">Mathematics</h3>
+                <span class="skill-card-caption">AI &amp; ML Foundation</span>
+              </div>
+            </div>
+
+            <ul class="skill-list">
+              <li class="skill-list-item">
+                <span>Linear Algebra</span>
+                <span class="status-pill">Developing Foundation</span>
+              </li>
+              <li class="skill-list-item">
+                <span>Calculus</span>
+                <span class="status-pill">Developing Foundation</span>
+              </li>
+              <li class="skill-list-item">
+                <span>Statistics</span>
+                <span class="status-pill">Developing Foundation</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Card 4: Development Tools -->
+          <article class="skill-card card reveal" data-delay="180">
+            <div class="skill-card-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+                </svg>
+              </div>
+              <div>
+                <h3 class="skill-card-title">Development Tools</h3>
+                <span class="skill-card-caption">Daily Environment</span>
+              </div>
+            </div>
+
+            <ul class="skill-tags">
+              <li class="skill-tag">Visual Studio Code</li>
+              <li class="skill-tag">Google Colab</li>
+              <li class="skill-tag">GitHub</li>
+              <li class="skill-tag">Microsoft Excel</li>
+            </ul>
+          </article>
+
+          <!-- Card 5: Areas of Interest -->
+          <article class="skill-card card skill-card--wide reveal" data-delay="220">
+            <div class="skill-card-head">
+              <div class="skill-icon skill-icon--violet" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="3"></circle>
+                  <path d="M12 2v3M12 19v3M4.93 4.93l2.12 2.12M16.95 16.95l2.12 2.12M2 12h3M19 12h3M4.93 19.07l2.12-2.12M16.95 7.05l2.12-2.12"></path>
+                </svg>
+              </div>
+              <div>
+                <h3 class="skill-card-title">Areas of Interest</h3>
+                <span class="skill-card-caption">Ongoing Learning &amp; Academic Exploration</span>
+              </div>
+            </div>
+
+            <p class="skill-note">
+              Fields I am actively studying and exploring as I progress through my Artificial Intelligence specialization:
+            </p>
+
+            <ul class="skill-tags skill-tags--interest">
+              <li class="skill-tag skill-tag--interest">Artificial Intelligence</li>
+              <li class="skill-tag skill-tag--interest">Machine Learning</li>
+              <li class="skill-tag skill-tag--interest">Data Science</li>
+              <li class="skill-tag skill-tag--interest">Mathematical Computing</li>
+              <li class="skill-tag skill-tag--interest">Emerging Technologies</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PROJECTS SECTION ==================== -->
+    <section id="projects" class="projects section" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Projects</span>
+          <h2 id="projects-heading" class="section-title">Projects &amp; Learning Initiatives</h2>
+          <p class="section-subtitle">
+            Each project reflects where I am today—transparently distinguishing active practice, works under development, and early concepts.
+          </p>
+        </div>
+
+        <!-- Project Category Filter -->
+        <div class="project-filters reveal" role="group" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn is-active" data-filter="all">All</button>
+          <button type="button" class="filter-btn" data-filter="software">Software</button>
+          <button type="button" class="filter-btn" data-filter="programming">Programming</button>
+          <button type="button" class="filter-btn" data-filter="web">Web</button>
+          <button type="button" class="filter-btn" data-filter="ai">Artificial Intelligence</button>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: Civilmate -->
+          <article class="project-card card reveal" data-category="software">
+            <div class="project-top">
+              <span class="project-category">Software Development</span>
+              <span class="project-status project-status--dev">
+                <span class="status-dot" aria-hidden="true"></span>
+                Under Development
+              </span>
+            </div>
+
+            <h3 class="project-title">Civilmate</h3>
+            <p class="project-description">
+              A construction inventory management application designed to help civil engineers and site supervisors track materials, monitor stock levels, and manage inventory movements efficiently.
+            </p>
+
+            <ul class="project-tech" aria-label="Technologies planned for Civilmate">
+              <li>Expo</li>
+              <li>React Native</li>
+              <li>Supabase</li>
+            </ul>
+
+            <div class="project-actions">
+              <button
+                type="button"
+                class="project-link placeholder-trigger"
+                data-placeholder-label="Civilmate repository URL"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                </svg>
+                <span>GitHub Link (Placeholder)</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 2: Python Problem Solving -->
+          <article class="project-card card reveal" data-category="programming" data-delay="60">
+            <div class="project-top">
+              <span class="project-category">Programming</span>
+              <span class="project-status project-status--active">
+                <span class="status-dot" aria-hidden="true"></span>
+                Active Practice
+              </span>
+            </div>
+
+            <h3 class="project-title">Python Problem Solving</h3>
+            <p class="project-description">
+              A collection of Python programming exercises and problem-solving challenges covering loops, functions, data structures, object-oriented programming, and algorithmic thinking.
+            </p>
+
+            <ul class="project-tech" aria-label="Technologies used in Python Problem Solving">
+              <li>Python</li>
+            </ul>
+
+            <div class="project-actions">
+              <button
+                type="button"
+                class="project-link placeholder-trigger"
+                data-placeholder-label="Python Problem Solving GitHub repository URL"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                </svg>
+                <span>GitHub Link (Placeholder)</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 3: CodeQuiz -->
+          <article class="project-card card reveal" data-category="web" data-delay="120">
+            <div class="project-top">
+              <span class="project-category">Web Development</span>
+              <span class="project-status project-status--concept">
+                <span class="status-dot" aria-hidden="true"></span>
+                Concept / Development Project
+              </span>
+            </div>
+
+            <h3 class="project-title">CodeQuiz</h3>
+            <p class="project-description">
+              An interactive programming quiz platform designed to help learners test their knowledge, practice coding concepts, and improve their technical skills through engaging challenges.
+            </p>
+
+            <ul class="project-tech" aria-label="Focus tags for CodeQuiz">
+              <li>Concept Design</li>
+              <li>Interactive Learning</li>
+            </ul>
+
+            <div class="project-actions">
+              <button
+                type="button"
+                class="project-link placeholder-trigger"
+                data-placeholder-label="CodeQuiz project URL"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+                <span>Project Link (Placeholder)</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 4: AI Learning Journey -->
+          <article class="project-card card reveal" data-category="ai" data-delay="180">
+            <div class="project-top">
+              <span class="project-category">Artificial Intelligence</span>
+              <span class="project-status project-status--ongoing">
+                <span class="status-dot" aria-hidden="true"></span>
+                Ongoing Learning
+              </span>
+            </div>
+
+            <h3 class="project-title">AI Learning Journey</h3>
+            <p class="project-description">
+              A personal learning initiative focused on building a strong foundation in Artificial Intelligence through mathematics, Python programming, and exploration of Machine Learning concepts.
+            </p>
+
+            <ul class="project-tech" aria-label="Topics covered in AI Learning Journey">
+              <li>Python</li>
+              <li>Linear Algebra</li>
+              <li>Calculus</li>
+              <li>Statistics</li>
+            </ul>
+
+            <div class="project-actions">
+              <button
+                type="button"
+                class="project-link placeholder-trigger"
+                data-placeholder-label="AI Learning Journey repository URL"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                </svg>
+                <span>GitHub Link (Placeholder)</span>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== EDUCATION & LEARNING JOURNEY ==================== -->
+    <section id="education" class="education section" aria-labelledby="education-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Academic &amp; Technical Path</span>
+          <h2 id="education-heading" class="section-title">Education &amp; Learning Journey</h2>
+        </div>
+
+        <div class="timeline">
+          <!-- Timeline Item 1: Mansoura University -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card card">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="timeline-title">Mansoura University</h3>
+                  <p class="timeline-role">Computer Science Student &middot; Mansoura, Egypt</p>
+                </div>
+                <span class="timeline-status">Second Year &ndash; Currently Studying</span>
+              </div>
+              <p class="timeline-specialization">
+                <strong>Specialization:</strong> Artificial Intelligence
+              </p>
+              <p class="timeline-desc">
+                Building a strong academic foundation in Computer Science, programming, mathematics, and Artificial Intelligence.
+              </p>
+            </div>
+          </article>
+
+          <!-- Timeline Item 2: Python Programming -->
+          <article class="timeline-item reveal" data-delay="60">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card card">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="timeline-title">Python Programming</h3>
+                </div>
+                <span class="timeline-status">Completed Fundamentals &ndash; Intermediate Level</span>
+              </div>
+              <p class="timeline-desc">
+                Completed learning Python fundamentals and continued developing practical programming skills through exercises and projects.
+              </p>
+            </div>
+          </article>
+
+          <!-- Timeline Item 3: Object-Oriented Programming -->
+          <article class="timeline-item reveal" data-delay="120">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card card">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="timeline-title">Object-Oriented Programming</h3>
+                </div>
+                <span class="timeline-status">Studied</span>
+              </div>
+              <p class="timeline-desc">
+                Studied OOP principles and practiced organizing programs using classes, objects, and core object-oriented concepts.
+              </p>
+            </div>
+          </article>
+
+          <!-- Timeline Item 4: Mathematics for AI -->
+          <article class="timeline-item reveal" data-delay="180">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card card">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="timeline-title">Mathematics for AI</h3>
+                </div>
+                <span class="timeline-status">Ongoing Academic Learning</span>
+              </div>
+              <ul class="timeline-topics" aria-label="Mathematics topics">
+                <li>Linear Algebra</li>
+                <li>Calculus</li>
+                <li>Statistics</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== WHAT I DO / AREAS OF FOCUS ==================== -->
+    <section id="focus" class="focus section" aria-labelledby="focus-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">What I Do</span>
+          <h2 id="focus-heading" class="section-title">Areas of Focus</h2>
+          <p class="section-subtitle">
+            Where I invest my time every week as a Computer Science student building toward Artificial Intelligence Engineering.
+          </p>
+        </div>
+
+        <div class="focus-grid">
+          <article class="focus-card card reveal">
+            <div class="focus-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="4 17 10 11 4 5"></polyline>
+                <line x1="12" y1="19" x2="20" y2="19"></line>
+              </svg>
+            </div>
+            <h3 class="focus-title">Python Programming</h3>
+            <p class="focus-desc">
+              Developing Python scripts and solving programming problems using fundamental and intermediate concepts.
+            </p>
+          </article>
+
+          <article class="focus-card card reveal" data-delay="60">
+            <div class="focus-icon focus-icon--violet" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 18h6"></path>
+                <path d="M10 22h4"></path>
+                <path d="M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0 0 18 8 6 6 0 0 0 6 8c0 1 .23 2.23 1.5 3.5A4.61 4.61 0 0 1 8.91 14"></path>
+              </svg>
+            </div>
+            <h3 class="focus-title">Problem Solving</h3>
+            <p class="focus-desc">
+              Breaking down programming challenges and developing logical solutions.
+            </p>
+          </article>
+
+          <article class="focus-card card reveal" data-delay="120">
+            <div class="focus-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+                <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+              </svg>
+            </div>
+            <h3 class="focus-title">Learning &amp; Experimentation</h3>
+            <p class="focus-desc">
+              Exploring new technologies, Python libraries, and practical programming applications.
+            </p>
+          </article>
+
+          <article class="focus-card card reveal" data-delay="180">
+            <div class="focus-icon focus-icon--violet" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                <path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"></path>
+              </svg>
+            </div>
+            <h3 class="focus-title">AI &amp; Mathematics Exploration</h3>
+            <p class="focus-desc">
+              Building mathematical and programming foundations for future Artificial Intelligence and Machine Learning projects.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CAREER OBJECTIVE SECTION ==================== -->
+    <section id="objective" class="objective section" aria-labelledby="objective-heading">
+      <div class="container">
+        <div class="objective-banner reveal">
+          <div class="objective-glow" aria-hidden="true"></div>
+          <span class="section-eyebrow">Career Objective</span>
+          <h2 id="objective-heading" class="objective-heading">Vision for the Future</h2>
+
+          <blockquote class="objective-quote">
+            "My goal is to become a skilled AI Engineer capable of developing intelligent solutions that create real-world impact. I aspire to gain international experience at a leading technology company, collaborate with talented people from around the world, and eventually build my own global technology company that contributes to the future of innovation."
+          </blockquote>
+
+          <ul class="objective-pillars" aria-label="Core career pillars">
+            <li class="pillar-pill">Artificial Intelligence</li>
+            <li class="pillar-pill">Global Opportunities</li>
+            <li class="pillar-pill">Innovation</li>
+            <li class="pillar-pill">Meaningful Impact</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section id="contact" class="contact section" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Contact</span>
+          <h2 id="contact-heading" class="section-title">Let's Build Something Meaningful Together.</h2>
+          <p class="section-subtitle">
+            I'm always open to connecting with people who share an interest in technology, programming, and Artificial Intelligence. Feel free to reach out, exchange ideas, or explore potential opportunities.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Info & Social Links -->
+          <div class="contact-info card reveal">
+            <h3 class="contact-info-title">Connect Online</h3>
+            <p class="contact-info-text">
+              Based in Mansoura, Egypt &mdash; studying Computer Science (Artificial Intelligence) at Mansoura University. Open to learning communities, internships, academic collaborations, and tech conversations.
+            </p>
+
+            <div class="social-links" aria-label="Social media profiles">
+              <a
+                href="https://www.linkedin.com/in/mahmoud-ayman-43a711447/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-card"
+              >
+                <span class="social-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                    <rect x="2" y="9" width="4" height="12"></rect>
+                    <circle cx="4" cy="4" r="2"></circle>
+                  </svg>
+                </span>
+                <span class="social-meta">
+                  <span class="social-name">LinkedIn</span>
+                  <span class="social-handle">Connect on LinkedIn</span>
+                </span>
+                <span class="social-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+
+              <a
+                href="https://github.com/mahmoudayman216"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-card"
+              >
+                <span class="social-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                  </svg>
+                </span>
+                <span class="social-meta">
+                  <span class="social-name">GitHub</span>
+                  <span class="social-handle">@mahmoudayman216</span>
+                </span>
+                <span class="social-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+
+              <button
+                type="button"
+                class="social-card placeholder-trigger"
+                data-placeholder-label="YouTube channel URL"
+              >
+                <span class="social-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path>
+                    <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon>
+                  </svg>
+                </span>
+                <span class="social-meta">
+                  <span class="social-name">YouTube</span>
+                  <span class="social-handle">Channel URL placeholder</span>
+                </span>
+                <span class="social-badge">Soon</span>
+              </button>
+
+              <a
+                href="https://www.facebook.com/share/1E3L6dZBnV/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-card"
+              >
+                <span class="social-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                  </svg>
+                </span>
+                <span class="social-meta">
+                  <span class="social-name">Facebook</span>
+                  <span class="social-handle">Connect on Facebook</span>
+                </span>
+                <span class="social-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Contact Form (Frontend-Only Demonstration) -->
+          <form id="contact-form" class="contact-form card reveal" data-delay="100" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contact-name" class="form-label">Name</label>
+                <input
+                  type="text"
+                  id="contact-name"
+                  name="name"
+                  class="form-input"
+                  placeholder="Your full name"
+                  autocomplete="name"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="contact-email" class="form-label">Email</label>
+                <input
+                  type="email"
+                  id="contact-email"
+                  name="email"
+                  class="form-input"
+                  placeholder="you@example.com"
+                  autocomplete="email"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-subject" class="form-label">Subject</label>
+              <input
+                type="text"
+                id="contact-subject"
+                name="subject"
+                class="form-input"
+                placeholder="Collaboration, internship, or tech discussion"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="contact-message" class="form-label">Message</label>
+              <textarea
+                id="contact-message"
+                name="message"
+                class="form-textarea"
+                rows="5"
+                placeholder="Write your message here..."
+                required
+              ></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary btn-full">
+                <span>Send Message</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="22" y1="2" x2="11" y2="13"></line>
+                  <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+              </button>
+            </div>
+
+            <p class="form-integration-note">
+              <strong>Frontend Notice:</strong> This form validates input on the client side. A backend API or email integration (e.g., Formspree or EmailJS) is needed to actually transmit messages.
+            </p>
+
+            <div id="form-feedback" class="form-feedback" role="status" aria-live="polite" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <p class="footer-copy">&copy; 2026 Mahmoud Abdelbade. All Rights Reserved.</p>
+        <p class="footer-sub">Built with semantic HTML5, modern CSS3, and Vanilla JavaScript.</p>
+      </div>
+
+      <div class="footer-controls">
+        <div class="footer-socials" aria-label="Footer social links">
+          <a
+            href="https://www.linkedin.com/in/mahmoud-ayman-43a711447/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="footer-social-btn"
+            aria-label="LinkedIn"
+            title="LinkedIn"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+              <rect x="2" y="9" width="4" height="12"></rect>
+              <circle cx="4" cy="4" r="2"></circle>
+            </svg>
+          </a>
+          <a
+            href="https://github.com/mahmoudayman216"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="footer-social-btn"
+            aria-label="GitHub"
+            title="GitHub"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+            </svg>
+          </a>
+          <button
+            type="button"
+            class="footer-social-btn placeholder-trigger"
+            data-placeholder-label="YouTube channel URL"
+            aria-label="YouTube (placeholder)"
+            title="YouTube (placeholder)"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path>
+              <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon>
+            </svg>
+          </button>
+          <a
+            href="https://www.facebook.com/share/1E3L6dZBnV/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="footer-social-btn"
+            aria-label="Facebook"
+            title="Facebook"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+            </svg>
+          </a>
+        </div>
+
+        <button type="button" id="back-to-top" class="back-to-top" aria-label="Back to top">
+          <span>Back to Top</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 19V5M5 12l7-7 7 7"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification for Placeholder Links -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- Main Script -->
+  <script src="./js/script.js"></script>
+</body>
+</html>
